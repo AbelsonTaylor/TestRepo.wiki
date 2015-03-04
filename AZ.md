@@ -4,7 +4,7 @@ Information about AZ
 
 [Cat2](Cat2)
 
-[AZ | Cat1](Relative Cat1)
+[AZ|Cat1]
 
 [AZ][newpage]
 
