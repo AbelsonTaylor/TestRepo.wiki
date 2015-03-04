@@ -4,8 +4,8 @@ Information about AZ
 
 [Cat2](Cat2)
 
-[AZ|Cat1]
+[AZ|Cat1](test)
 
-[AZ][newpage]
+[AZ][newpage](test1)
 
 
